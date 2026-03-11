@@ -5,8 +5,8 @@ def num_input_validation() -> int:
         try:
             num = int(input("enter number "))
             return num
-        except ValueError:
-            print('that is not a number')
+        except ValueError or ZeroDivisionError as e:
+            print(f'invalid {e}')
 
 
 def get_lucky_numbers(amount: int) -> tuple[int]:
